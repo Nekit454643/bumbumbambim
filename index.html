@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FC Sprint — футбольный клуб</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Переключатели режимов просмотра (работают без JavaScript) -->
+  <input type="radio" name="view" id="v-desktop" checked>
+  <input type="radio" name="view" id="v-laptop">
+  <input type="radio" name="view" id="v-tablet">
+  <input type="radio" name="view" id="v-mobile-l">
+  <input type="radio" name="view" id="v-mobile-p">
+
+  <div class="toolbar" role="group" aria-label="Режим просмотра">
+    <label for="v-desktop"  title="Компьютер"><span class="ico ico--desktop"></span></label>
+    <label for="v-laptop"   title="Ноутбук"><span class="ico ico--laptop"></span></label>
+    <label for="v-tablet"   title="Планшет"><span class="ico ico--tablet"></span></label>
+    <label for="v-mobile-l" title="Телефон горизонтально"><span class="ico ico--mobile-l"></span></label>
+    <label for="v-mobile-p" title="Телефон вертикально"><span class="ico ico--mobile-p"></span></label>
+  </div>
+
+  <div class="stage">
+    <div class="frame">
+
+      <header class="header">
+        <div class="container header__inner">
+          <a class="logo" href="#">⚽ fc&nbsp;sprint</a>
+          <nav class="nav">
+            <a href="#">Главная</a>
+            <a href="#">О клубе</a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero container">
+          <h1>Футбол — это больше, чем игра</h1>
+          <p>
+            Следите за матчами, изучайте тактику и поддерживайте любимую команду.
+            Всё о футболе в одном месте — от юношеской академии до большой арены.
+          </p>
+          <p class="hero__credit">Фото: <a href="#">Freepik</a></p>
+        </section>
+
+        <section class="tiles container">
+          <a class="tile tile--photo tile--pitch" href="#">
+            <h2>Матчи</h2>
+            <span class="tile__icon">🏆</span>
+          </a>
+          <a class="tile tile--orange" href="#">
+            <h2>Тактика</h2>
+            <span class="tile__icon">📋</span>
+          </a>
+          <a class="tile tile--photo tile--crowd" href="#">
+            <h2>Трансферы</h2>
+            <span class="tile__icon">🔄</span>
+          </a>
+          <a class="tile tile--green" href="#">
+            <h2>Фанаты</h2>
+            <span class="tile__icon">📣</span>
+          </a>
+          <a class="tile tile--photo tile--boots" href="#">
+            <h2>Академия</h2>
+            <span class="tile__icon">👟</span>
+          </a>
+          <a class="tile tile--teal" href="#">
+            <h2>Стадион</h2>
+            <span class="tile__icon">🏟️</span>
+          </a>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>© 2026 FC Sprint. Учебный проект: нажмите, чтобы выбрать текст и отредактировать его.</p>
+      </footer>
+
+    </div>
+  </div>
+
+</body>
+</html>
